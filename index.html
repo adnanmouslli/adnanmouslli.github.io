@@ -3,16 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adnan Al-Mouslli | عدنان الموصللي – Software & IT Services</title>
-<meta name="description" content="Adnan Al-Mouslli – Full Stack Software Engineer. Software development, hosting, website management and IT services. Registered office in Rural Damascus, Syria.">
+<title>Mouslli Digital – Software & IT Services</title>
+<link rel="icon" href="logo.jpg">
+<link rel="apple-touch-icon" href="logo.jpg">
+<meta property="og:title" content="Mouslli Digital – Software & IT Services">
+<meta property="og:image" content="https://adnanmouslli.github.io/logo.jpg">
+<meta name="description" content="Mouslli Digital – founded by Adnan Al-Mouslli, Full Stack Software Engineer. Software development, hosting, website management and IT services. Registered office in Rural Damascus, Syria.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#0a1224; --navy2:#101b33; --navy3:#18264a;
+    --navy:#121417; --navy2:#191c21; --navy3:#22262d;
     --bg:#f3f5f9; --card:#ffffff; --ink:#0f172a; --muted:#5b6578; --line:#e3e7ef;
-    --blue:#2f6fed; --teal:#14b8a6; --blue-soft:#eaf1fe;
+    --blue:#0a9fd0; --teal:#00b4e6; --blue-soft:#e2f5fc;
     --radius:16px; --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.06);
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -30,6 +34,8 @@
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
   .brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:600}
   .mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--teal));display:grid;place-items:center;font:600 .9rem "JetBrains Mono",monospace;color:#fff}
+  .logo{width:38px;height:38px;border-radius:9px;display:block}
+  .hero-logo{width:96px;height:96px;border-radius:22px;margin:0 auto 26px;display:block;box-shadow:0 12px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
   .links{display:flex;gap:30px;font-size:.93rem;color:#b6c0d6}
   .links a:hover{color:#fff}
   .lang{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;border-radius:8px;padding:6px 14px;font:500 .85rem "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
@@ -39,7 +45,7 @@
   /* ---------- hero ---------- */
   header{position:relative;background:var(--navy);color:#fff;padding:150px 0 90px;overflow:hidden}
   header::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
-  header::after{content:"";position:absolute;width:700px;height:700px;top:-260px;inset-inline-end:-180px;background:radial-gradient(circle,rgba(47,111,237,.35),transparent 65%);pointer-events:none}
+  header::after{content:"";position:absolute;width:700px;height:700px;top:-260px;inset-inline-end:-180px;background:radial-gradient(circle,rgba(0,180,230,.28),transparent 65%);pointer-events:none}
   .hero{position:relative;z-index:1;max-width:780px;margin:0 auto;text-align:center}
   .hero .intro{margin:0 auto}
   .hero .actions{justify-content:center}
@@ -47,13 +53,13 @@
   .pill{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;color:#c9d4ea;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:6px 14px;border-radius:99px;margin-bottom:26px}
   .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(20,184,166,.2)}
   h1{font-size:clamp(2.4rem,5.4vw,4rem);line-height:1.15;font-weight:700;letter-spacing:-.02em}
-  .grad{background:linear-gradient(90deg,#7fb0ff,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .grad{background:linear-gradient(90deg,#00b4e6,#7dd8f5);-webkit-background-clip:text;background-clip:text;color:transparent}
   .role{font-size:clamp(1.15rem,2.2vw,1.45rem);font-weight:500;margin:14px 0 18px}
   .intro{color:#aab5cc;font-size:1.1rem;max-width:620px}
   .actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
   .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:10px;font-weight:600;font-size:.95rem;transition:.2s}
-  .btn.primary{background:var(--blue);color:#fff;box-shadow:0 8px 24px rgba(47,111,237,.35)}
-  .btn.primary:hover{background:#245ed6;transform:translateY(-1px)}
+  .btn.primary{background:var(--blue);color:#fff;box-shadow:0 8px 24px rgba(0,180,230,.28)}
+  .btn.primary:hover{background:#0889b4;transform:translateY(-1px)}
   .btn.outline{border:1px solid rgba(255,255,255,.25);color:#fff}
   .btn.outline:hover{background:rgba(255,255,255,.08)}
 
@@ -145,7 +151,7 @@
 
   /* contact */
   .contact{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-  .contact::before{content:"";position:absolute;width:800px;height:800px;top:-400px;left:50%;transform:translateX(-50%);background:radial-gradient(circle,rgba(47,111,237,.28),transparent 60%)}
+  .contact::before{content:"";position:absolute;width:800px;height:800px;top:-400px;left:50%;transform:translateX(-50%);background:radial-gradient(circle,rgba(0,180,230,.22),transparent 60%)}
   .contact .head p{color:#a5b1c9}
   .contact .label{background:rgba(127,176,255,.12);color:#9cc0ff}
   .cgrid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -169,7 +175,7 @@
   .ltr{direction:ltr;unicode-bidi:isolate}
   html[lang="ar"] .ltr{text-align:right}
   .row a.v:hover{color:var(--blue)}
-  footer{background:#070d1a;color:#7d8aa5;font-size:.86rem;padding:26px 0}
+  footer{background:#0b0c0e;color:#7d8aa5;font-size:.86rem;padding:26px 0}
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </style>
 </head>
@@ -177,7 +183,7 @@
 
 <nav id="nav">
   <div class="wrap">
-    <a href="#" class="brand"><span class="ar">عدنان الموصللي</span><span class="en">Adnan Al-Mouslli</span></a>
+    <a href="#" class="brand"><img src="logo.jpg" alt="Mouslli Digital" class="logo">Mouslli Digital</a>
     <div class="links">
       <a href="#about"><span class="ar">عن المكتب</span><span class="en">About</span></a>
       <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
@@ -193,14 +199,15 @@
   <div class="wrap">
     <div class="hero">
       <div>
-        <h1><span class="ar">عدنان <span class="grad">الموصللي</span></span><span class="en">Adnan <span class="grad">Al-Mouslli</span></span></h1>
-        <div class="role"><span class="ar">مهندس برمجيات Full Stack · للخدمات البرمجية والتقنية</span><span class="en">Full Stack Software Engineer · Software &amp; IT Services</span></div>
+        <img src="logo.jpg" alt="Mouslli Digital" class="hero-logo">
+        <h1 dir="ltr">Mouslli <span class="grad">Digital</span></h1>
+        <div class="role"><span class="ar">للخدمات البرمجية والتقنية · المؤسس: م. عدنان الموصللي</span><span class="en">Software &amp; IT Services · Founded by Eng. Adnan Al-Mouslli</span></div>
         <p class="intro">
-          <span class="ar">أبني أنظمة ويب وموبايل قابلة للتوسع لجهات حكومية وشركات، من تحليل المتطلبات وحتى الإطلاق والدعم.</span>
-          <span class="en">I build scalable web and mobile systems for government entities and companies, from requirements to launch and support.</span>
+          <span class="ar">نبني أنظمة ويب وموبايل قابلة للتوسع لجهات حكومية وشركات، من تحليل المتطلبات وحتى الإطلاق والدعم.</span>
+          <span class="en">We build scalable web and mobile systems for government entities and companies, from requirements to launch and support.</span>
         </p>
         <div class="actions">
-          <a class="btn primary" href="#contact"><span class="ar">تواصل معي</span><span class="en">Get in touch</span></a>
+          <a class="btn primary" href="#contact"><span class="ar">تواصل معنا</span><span class="en">Get in touch</span></a>
           <a class="btn outline" href="#projects"><span class="ar">شاهد الأعمال</span><span class="en">View work</span></a>
         </div>
       </div>
@@ -220,8 +227,8 @@
       <span class="label">01 / ABOUT</span>
       <h2><span class="ar">مكتب برمجي مسجّل رسمياً</span><span class="en">An officially registered software office</span></h2>
       <p class="big">
-        <span class="ar">أتولى دورة تطوير المشروع كاملة في مشاريع حكومية وتجارية وريادية، مع التركيز على أنظمة متينة سهلة التوسع والصيانة.</span>
-        <span class="en">I own the full project lifecycle across government, commercial and startup work, focused on systems that are robust and easy to scale and maintain.</span>
+        <span class="ar">نتولى دورة تطوير المشروع كاملة في مشاريع حكومية وتجارية وريادية، مع التركيز على أنظمة متينة سهلة التوسع والصيانة.</span>
+        <span class="en">We own the full project lifecycle across government, commercial and startup work, focused on systems that are robust and easy to scale and maintain.</span>
       </p>
       <ul class="checks">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span><span class="ar">أنظمة حكومية وأنظمة موارد بشرية تعمل لدى شركات كبيرة</span><span class="en">Government platforms and HR systems running at large companies</span></span></li>
@@ -231,6 +238,7 @@
     </div>
     <div class="reg">
       <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg><span class="ar">بيانات السجل التجاري</span><span class="en">Commercial registration</span></h3>
+      <div class="r"><span class="ar">العلامة التجارية</span><span class="en">Brand</span><span>Mouslli Digital</span></div>
       <div class="r"><span class="ar">الاسم التجاري</span><span class="en">Trade name</span><span><span class="ar">عدنان الموصللي بن محمد باسم</span><span class="en">Adnan Al-Mouslli</span></span></div>
       <div class="r"><span class="ar">رقم السجل</span><span class="en">CR number</span><span class="mono">0310111700</span></div>
       <div class="r"><span class="ar">تاريخ التسجيل</span><span class="en">Registered</span><span class="mono">2026/11/24</span></div>
@@ -262,7 +270,7 @@
     <div class="head">
       <span class="label">03 / EXPERIENCE</span>
       <h2><span class="ar">الخبرات العملية</span><span class="en">Experience</span></h2>
-      <p><span class="ar">أبرز الأنظمة التي عملت عليها.</span><span class="en">Key systems I have worked on.</span></p>
+      <p><span class="ar">أبرز الأنظمة التي عملنا عليها.</span><span class="en">Key systems we have worked on.</span></p>
     </div>
     <div class="timeline">
       <div class="tl"><div class="card">
@@ -343,11 +351,12 @@
     <div class="head">
       <span class="label">06 / CONTACT</span>
       <h2><span class="ar">بيانات المكتب والتواصل</span><span class="en">Office Details &amp; Contact</span></h2>
-      <p><span class="ar">يسعدني مناقشة مشروعك.</span><span class="en">Happy to discuss your project.</span></p>
+      <p><span class="ar">يسعدنا مناقشة مشروعك.</span><span class="en">We'd be glad to discuss your project.</span></p>
     </div>
     <div class="info">
       <div class="card">
         <h3 class="ctitle"><span class="ar">بيانات المكتب</span><span class="en">Office</span></h3>
+        <div class="row"><span class="k"><span class="ar">العلامة التجارية</span><span class="en">Brand</span></span><span class="v">Mouslli Digital</span></div>
         <div class="row"><span class="k"><span class="ar">الاسم التجاري</span><span class="en">Trade name</span></span><span class="v"><span class="ar">عدنان الموصللي بن محمد باسم</span><span class="en">Adnan Al-Mouslli</span></span></div>
         <div class="row"><span class="k"><span class="ar">السجل التجاري</span><span class="en">Commercial Reg.</span></span><span class="v mono">0310111700</span></div>
         <div class="row"><span class="k"><span class="ar">العنوان</span><span class="en">Address</span></span><span class="v"><span class="ar">سوريا، ريف دمشق، يلدا، الشارع العام. عقار 1880/1، مكتب 15، غرفة 05</span><span class="en">Main Street, Yalda, Rural Damascus, Syria. Property 1880/1, Office 15, Room 05</span></span></div>
@@ -366,7 +375,7 @@
 
 <footer>
   <div class="wrap">
-    <span><span class="ar">© <span class="yr"></span> عدنان الموصللي · للخدمات البرمجية والتقنية</span><span class="en">© <span class="yr"></span> Adnan Al-Mouslli · Software &amp; IT Services</span></span>
+    <span><span class="ar">© <span class="yr"></span> Mouslli Digital · للخدمات البرمجية والتقنية</span><span class="en">© <span class="yr"></span> Mouslli Digital · Software &amp; IT Services</span></span>
     <span><span class="ar">سجل تجاري <span class="mono">0310111700</span> · ريف دمشق</span><span class="en">CR No. <span class="mono">0310111700</span> · Rural Damascus</span></span>
   </div>
 </footer>
