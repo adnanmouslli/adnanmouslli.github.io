@@ -40,14 +40,16 @@
   header{position:relative;background:var(--navy);color:#fff;padding:150px 0 90px;overflow:hidden}
   header::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
   header::after{content:"";position:absolute;width:700px;height:700px;top:-260px;inset-inline-end:-180px;background:radial-gradient(circle,rgba(47,111,237,.35),transparent 65%);pointer-events:none}
-  .hero{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .hero{position:relative;z-index:1;max-width:780px;margin:0 auto;text-align:center}
+  .hero .intro{margin:0 auto}
+  .hero .actions{justify-content:center}
   @media(max-width:960px){.hero{grid-template-columns:1fr}}
   .pill{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;color:#c9d4ea;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:6px 14px;border-radius:99px;margin-bottom:26px}
   .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(20,184,166,.2)}
   h1{font-size:clamp(2.4rem,5.4vw,4rem);line-height:1.15;font-weight:700;letter-spacing:-.02em}
   .grad{background:linear-gradient(90deg,#7fb0ff,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
   .role{font-size:clamp(1.15rem,2.2vw,1.45rem);font-weight:500;margin:14px 0 18px}
-  .intro{color:#aab5cc;font-size:1.06rem;max-width:560px}
+  .intro{color:#aab5cc;font-size:1.1rem;max-width:620px}
   .actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
   .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:10px;font-weight:600;font-size:.95rem;transition:.2s}
   .btn.primary{background:var(--blue);color:#fff;box-shadow:0 8px 24px rgba(47,111,237,.35)}
@@ -156,6 +158,17 @@
   .cc b{font-weight:500;font-size:.95rem;direction:ltr;unicode-bidi:isolate;display:inline-block;word-break:break-all}
   .addr{position:relative;z-index:1;margin-top:16px;text-align:center;color:#a5b1c9;font-size:.95rem;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px}
 
+  .info{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:760px){.info{grid-template-columns:1fr}}
+  .info .card:hover{transform:none}
+  .ctitle{padding-bottom:12px;margin-bottom:4px;border-bottom:2px solid var(--blue);display:inline-block}
+  .row{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0}
+  .row .k{color:var(--muted);min-width:120px;font-size:.92rem;flex:none}
+  .row .v{font-weight:500;font-size:.95rem}
+  .ltr{direction:ltr;unicode-bidi:isolate}
+  html[lang="ar"] .ltr{text-align:right}
+  .row a.v:hover{color:var(--blue)}
   footer{background:#070d1a;color:#7d8aa5;font-size:.86rem;padding:26px 0}
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </style>
@@ -164,7 +177,7 @@
 
 <nav id="nav">
   <div class="wrap">
-    <a href="#" class="brand"><span class="mark">AM</span><span class="ar">عدنان الموصللي</span><span class="en">Adnan Al-Mouslli</span></a>
+    <a href="#" class="brand"><span class="ar">عدنان الموصللي</span><span class="en">Adnan Al-Mouslli</span></a>
     <div class="links">
       <a href="#about"><span class="ar">عن المكتب</span><span class="en">About</span></a>
       <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
@@ -180,7 +193,6 @@
   <div class="wrap">
     <div class="hero">
       <div>
-        <div class="pill"><span class="dot"></span><span class="ar">متاح لمشاريع جديدة</span><span class="en">Available for new projects</span></div>
         <h1><span class="ar">عدنان <span class="grad">الموصللي</span></span><span class="en">Adnan <span class="grad">Al-Mouslli</span></span></h1>
         <div class="role"><span class="ar">مهندس برمجيات Full Stack · للخدمات البرمجية والتقنية</span><span class="en">Full Stack Software Engineer · Software &amp; IT Services</span></div>
         <p class="intro">
@@ -192,23 +204,12 @@
           <a class="btn outline" href="#projects"><span class="ar">شاهد الأعمال</span><span class="en">View work</span></a>
         </div>
       </div>
-      <div class="code">
-        <div class="code-bar"><i></i><i></i><i></i><span>office.ts</span></div>
-<pre><span class="k1">const</span> <span class="k2">office</span> = {
-  name:     <span class="k3">"Adnan Al-Mouslli"</span>,
-  type:     <span class="k3">"Software &amp; IT Services"</span>,
-  cr:       <span class="k4">0310111700</span>,
-  location: <span class="k3">"Rural Damascus, Syria"</span>,
-  stack:    [<span class="k3">"NestJS"</span>, <span class="k3">"React"</span>, <span class="k3">"Flutter"</span>],
-  experience: <span class="k4">4</span>, <span class="k5">// years</span>
-};</pre>
-      </div>
     </div>
     <div class="stats">
       <div class="stat"><b>4+</b><span class="ar">سنوات خبرة</span><span class="en">Years of experience</span></div>
       <div class="stat"><b>15+</b><span class="ar">مشروعاً منجزاً</span><span class="en">Delivered projects</span></div>
       <div class="stat"><b>500+</b><span class="ar">مسألة على Codeforces</span><span class="en">Codeforces problems</span></div>
-      <div class="stat"><b>#2</b><span class="ar">على دفعة هندسة الحاسوب</span><span class="en">Computer Eng. class rank</span></div>
+      <div class="stat"><b>10+</b><span class="ar">تطبيقات موبايل</span><span class="en">Mobile apps</span></div>
     </div>
   </div>
 </header>
@@ -265,6 +266,12 @@
     </div>
     <div class="timeline">
       <div class="tl"><div class="card">
+        <div class="tl-top"><h3>Avament</h3><span class="tag"><span class="ar">مهندس برمجيات</span><span class="en">Software Engineer</span></span></div>
+        <ul>
+          <li><span class="ar">تطوير تطبيقات الويب والموبايل لمنصة Avament.</span><span class="en">Developing web and mobile applications for the Avament platform.</span></li>
+        </ul>
+      </div></div>
+      <div class="tl"><div class="card">
         <div class="tl-top"><h3><span class="ar">نظام إدارة موظفي وزارة الأوقاف</span><span class="en">Ministry of Awqaf Employee Management System</span></h3><span class="tag"><span class="ar">حكومي · سوريا</span><span class="en">Government · Syria</span></span></div>
         <ul>
           <li><span class="ar">تطوير نظام إدارة الموظفين الحكومي ودورة حياة الموظف.</span><span class="en">Government employee management and lifecycle system.</span></li>
@@ -295,18 +302,18 @@
     <div class="head">
       <span class="label">04 / PROJECTS</span>
       <h2><span class="ar">أبرز المشاريع</span><span class="en">Selected Projects</span></h2>
-      <p><span class="ar">مشاريع منشورة وأنظمة قيد التشغيل.</span><span class="en">Shipped apps and systems in production.</span></p>
+      <p><span class="ar">مشاريع ويب وموبايل وأنظمة مؤسسية.</span><span class="en">Web, mobile and enterprise systems.</span></p>
     </div>
     <div class="grid3">
-      <div class="card proj"><div class="proj-top"><h3>Radar</h3><span class="live"><span class="ar">قيد التشغيل</span><span class="en">Live</span></span></div><p><span class="ar">منصة إعلانية للموبايل بنظام الريلز.</span><span class="en">Reels-based mobile ad platform.</span></p><div class="chips"><span class="chip">Flutter</span></div></div>
-      <div class="card proj"><div class="proj-top"><h3>Khabir</h3><span class="live"><span class="ar">قيد التشغيل</span><span class="en">Live</span></span></div><p><span class="ar">منصة الخبراء، تطبيق موبايل.</span><span class="en">Experts platform, mobile app.</span></p><div class="chips"><span class="chip">Flutter</span></div></div>
+      <div class="card proj"><div class="proj-top"><h3>Avament</h3></div><p><span class="ar">تطبيقات ويب وموبايل لمنصة Avament.</span><span class="en">Web and mobile applications for the Avament platform.</span></p><div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Flutter</span></div></div>
+      <div class="card proj"><div class="proj-top"><h3>Radar</h3></div><p><span class="ar">منصة إعلانية للموبايل بنظام الريلز.</span><span class="en">Reels-based mobile ad platform.</span></p><div class="chips"><span class="chip">Flutter</span></div></div>
+      <div class="card proj"><div class="proj-top"><h3>Khabir</h3></div><p><span class="ar">منصة الخبراء، تطبيق موبايل.</span><span class="en">Experts platform, mobile app.</span></p><div class="chips"><span class="chip">Flutter</span></div></div>
       <div class="card proj"><div class="proj-top"><h3><span class="ar">نظام تتبع لمصنع XO</span><span class="en">XO Factory Tracking</span></h3></div><p><span class="ar">تتبع الإنتاج والعمليات.</span><span class="en">Production and operations tracking.</span></p><div class="chips"><span class="chip">Node.js</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">PostgreSQL</span><span class="chip">Prisma</span></div></div>
       <div class="card proj"><div class="proj-top"><h3><span class="ar">أتمتة مصنع حلويات</span><span class="en">Confectionery Factory Automation</span></h3></div><p><span class="ar">دمشق.</span><span class="en">Damascus.</span></p><div class="chips"><span class="chip">NestJS</span><span class="chip">PostgreSQL</span><span class="chip">Prisma</span></div></div>
       <div class="card proj"><div class="proj-top"><h3><span class="ar">نظام موارد بشرية</span><span class="en">HR System</span></h3></div><p><span class="ar">يعمل في مصر وسوريا.</span><span class="en">Running in Egypt and Syria.</span></p><div class="chips"><span class="chip">Angular</span><span class="chip">Flask</span><span class="chip">SQL Server</span></div></div>
       <div class="card proj"><div class="proj-top"><h3><span class="ar">مول ثلاثي الأبعاد</span><span class="en">3D Virtual Mall</span></h3></div><p><span class="ar">مشروع التخرج، بعلامة 99٪.</span><span class="en">Graduation project, graded 99%.</span></p><div class="chips"><span class="chip">Unreal Engine 5</span><span class="chip">3ds Max</span><span class="chip">PHP</span><span class="chip">Python</span></div></div>
       <div class="card proj"><div class="proj-top"><h3><span class="ar">أتمتة عيادة طبية</span><span class="en">Medical Clinic Automation</span></h3></div><p><span class="ar">أتمتة أعمال العيادة.</span><span class="en">Clinic workflow automation.</span></p><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span></div></div>
       <div class="card proj"><div class="proj-top"><h3><span class="ar">نظام إدارة مزرعة</span><span class="en">Farm Management</span></h3></div><p><span class="ar">تطبيق موبايل مع خادم خلفي.</span><span class="en">Mobile app with backend.</span></p><div class="chips"><span class="chip">Flutter</span><span class="chip">PHP</span><span class="chip">MySQL</span></div></div>
-      <div class="card proj"><div class="proj-top"><h3><span class="ar">مشاريع إضافية</span><span class="en">More Work</span></h3></div><p><span class="ar">أكثر من 10 تطبيقات Flutter، و3+ مشاريع في تعلم الآلة وتنقيب البيانات.</span><span class="en">10+ Flutter apps and 3+ machine learning and data mining projects.</span></p><div class="chips"><span class="chip">Flutter</span><span class="chip">TensorFlow</span></div></div>
     </div>
   </div>
 </section>
@@ -324,29 +331,35 @@
       <div class="card skill"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Data &amp; ML</h3><div class="chips"><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span></div></div>
     </div>
     <div class="edu">
-      <div class="card"><h3><span class="ar">التعليم</span><span class="en">Education</span></h3><p><span class="ar">بكالوريوس هندسة الحاسوب، جامعة حلب (2019–2024)، الثاني على الدفعة.</span><span class="en">B.Sc. Computer Engineering, University of Aleppo (2019–2024), ranked 2nd.</span></p></div>
+      <div class="card"><h3><span class="ar">التعليم</span><span class="en">Education</span></h3><p><span class="ar">بكالوريوس هندسة الحاسوب، جامعة حلب، <bdi dir="ltr">2019 – 2024</bdi>.</span><span class="en">B.Sc. Computer Engineering, University of Aleppo (2019–2024).</span></p></div>
       <div class="card"><h3><span class="ar">الإنجازات</span><span class="en">Achievements</span></h3><p><span class="ar">مشاركات ACPC، وشهادة مسابقة التحليل والتصميم، جامعة القلمون 2023.</span><span class="en">ACPC participation; Analysis &amp; Design Competition, Qalamoun University 2023.</span></p></div>
       <div class="card"><h3><span class="ar">اللغات</span><span class="en">Languages</span></h3><p><span class="ar">العربية (الأم)، الإنجليزية (متقدم).</span><span class="en">Arabic (native), English (advanced).</span></p></div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact" class="alt">
   <div class="wrap">
-    <div class="head" style="position:relative;z-index:1">
+    <div class="head">
       <span class="label">06 / CONTACT</span>
-      <h2><span class="ar">لنبدأ مشروعك</span><span class="en">Let's build your project</span></h2>
-      <p><span class="ar">تواصل معي مباشرة عبر أي من القنوات التالية.</span><span class="en">Reach me directly through any of the channels below.</span></p>
+      <h2><span class="ar">بيانات المكتب والتواصل</span><span class="en">Office Details &amp; Contact</span></h2>
+      <p><span class="ar">يسعدني مناقشة مشروعك.</span><span class="en">Happy to discuss your project.</span></p>
     </div>
-    <div class="cgrid">
-      <a class="cc" href="https://wa.me/963994626977" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><small><span class="ar">موبايل / واتساب</span><span class="en">Mobile / WhatsApp</span></small><b>+963 994 626 977</b></a>
-      <a class="cc" href="mailto:adnanmouslli7@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><small><span class="ar">البريد الإلكتروني</span><span class="en">Email</span></small><b>adnanmouslli7@gmail.com</b></a>
-      <a class="cc" href="https://github.com/adnanmouslli" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.5 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"/></svg><small>GitHub</small><b>adnanmouslli</b></a>
-      <a class="cc" href="https://linkedin.com/in/adnan-mouslli" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg><small>LinkedIn</small><b>adnan-mouslli</b></a>
-    </div>
-    <div class="addr">
-      <span class="ar">العنوان: سوريا، ريف دمشق، يلدا، الشارع العام · عقار 1880/1، مكتب 15، غرفة 05</span>
-      <span class="en">Address: Main Street, Yalda, Rural Damascus, Syria · Property 1880/1, Office 15, Room 05</span>
+    <div class="info">
+      <div class="card">
+        <h3 class="ctitle"><span class="ar">بيانات المكتب</span><span class="en">Office</span></h3>
+        <div class="row"><span class="k"><span class="ar">الاسم التجاري</span><span class="en">Trade name</span></span><span class="v"><span class="ar">عدنان الموصللي بن محمد باسم</span><span class="en">Adnan Al-Mouslli</span></span></div>
+        <div class="row"><span class="k"><span class="ar">السجل التجاري</span><span class="en">Commercial Reg.</span></span><span class="v mono">0310111700</span></div>
+        <div class="row"><span class="k"><span class="ar">العنوان</span><span class="en">Address</span></span><span class="v"><span class="ar">سوريا، ريف دمشق، يلدا، الشارع العام. عقار 1880/1، مكتب 15، غرفة 05</span><span class="en">Main Street, Yalda, Rural Damascus, Syria. Property 1880/1, Office 15, Room 05</span></span></div>
+      </div>
+      <div class="card">
+        <h3 class="ctitle"><span class="ar">التواصل</span><span class="en">Contact</span></h3>
+        <div class="row"><span class="k"><span class="ar">الموبايل</span><span class="en">Mobile</span></span><a class="v ltr" href="tel:+963994626977">+963 994 626 977</a></div>
+        <div class="row"><span class="k"><span class="ar">واتساب</span><span class="en">WhatsApp</span></span><a class="v ltr" href="https://wa.me/963994626977" target="_blank" rel="noopener">wa.me/963994626977</a></div>
+        <div class="row"><span class="k"><span class="ar">البريد</span><span class="en">Email</span></span><a class="v ltr" href="mailto:adnanmouslli7@gmail.com">adnanmouslli7@gmail.com</a></div>
+        <div class="row"><span class="k">GitHub</span><a class="v ltr" href="https://github.com/adnanmouslli" target="_blank" rel="noopener">github.com/adnanmouslli</a></div>
+        <div class="row"><span class="k">LinkedIn</span><a class="v ltr" href="https://linkedin.com/in/adnan-mouslli" target="_blank" rel="noopener">linkedin.com/in/adnan-mouslli</a></div>
+      </div>
     </div>
   </div>
 </section>
